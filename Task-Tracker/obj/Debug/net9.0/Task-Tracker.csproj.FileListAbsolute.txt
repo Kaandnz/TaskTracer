@@ -1,0 +1,15 @@
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\bin\Debug\net9.0\Task-Tracker.exe
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\bin\Debug\net9.0\Task-Tracker.deps.json
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\bin\Debug\net9.0\Task-Tracker.runtimeconfig.json
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\bin\Debug\net9.0\Task-Tracker.dll
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\bin\Debug\net9.0\Task-Tracker.pdb
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.AssemblyInfoInputs.cache
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.AssemblyInfo.cs
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.csproj.CoreCompileInputs.cache
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.sourcelink.json
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.dll
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\refint\Task-Tracker.dll
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.pdb
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\Task-Tracker.genruntimeconfig.cache
+C:\Users\kaand\OneDrive\Desktop\GitGud\Task Tracer\Task-Tracker\obj\Debug\net9.0\ref\Task-Tracker.dll
